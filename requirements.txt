@@ -13,8 +13,8 @@ torch
 torchaudio
 ### whisper timestamped 
 whisper-timestamped
-protobuf==3.20.3
-pillow==9.0.0
+protobuf==4.21.0
+pillow==10.0.1
 moviepy==1.0.3
 progress
 questionary

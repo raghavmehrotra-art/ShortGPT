@@ -26,3 +26,6 @@ setup
 test.ipynb
 .venv/
 MANIFEST.in
+.libx_venv
+__pycache__/
+*.pyo
